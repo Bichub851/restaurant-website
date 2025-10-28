@@ -1,0 +1,108 @@
+header {
+  background: url("https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg") center/cover no-repeat;
+  height: 400px;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+nav#head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0,0,0,0.6);
+  padding: 10px 40px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+.card, .card2, .card3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  padding: 30px;
+}
+
+.card img, .card2 img, .card3 img {
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card img:hover, .card2 img:hover, .card3 img:hover {
+  transform: scale(1.05);
+}
+
+.card p, .card2 p, .card3 p {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#contacts {
+  text-align: center;
+  padding: 40px;
+  background-color: #222;
+  color: white;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.icons .icon a {
+  font-size: 30px;
+  color: white;
+  transition: color 0.3s;
+}
+
+.icons .icon a:hover {
+  color: gold;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position: relative;
+}
+
+.up-arrow {
+  position: absolute;
+  right: 20px;
+  top: -30px;
+}
+
+.up-arrow a {
+  color: gold;
+  font-size: 24px;
+}
+
+.abouts{
+    text-align: center;
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+    
+}
+#menu{
+    text-align: center;
+    text-decoration-line: underline;
+    text-decoration-color: blue;
+}
